@@ -67,25 +67,25 @@ I am a **Computer Science & Engineering undergraduate (2025–2029)** at **Madan
 
 | 🏆 **Platform** | 👤 **Handle** | 📊 **Live Rating / Rank** | 🎯 **Problems Solved** | 🔗 **Profile Link** |
 | :--- | :--- | :--- | :--- | :--- |
-| <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="18" height="18" alt="LeetCode" /> **LeetCode** | [`@Code_Tushar`](https://leetcode.com/u/Code_Tushar/) | **Global #1,277,701** | **141 Solved** <br/> 🟢 91 Easy &bull; 🟡 49 Med &bull; 🔴 1 Hard | [Visit Profile ↗](https://leetcode.com/u/Code_Tushar/) |
+| <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="18" height="18" alt="LeetCode" /> **LeetCode** | [`@Code_Tushar`](https://leetcode.com/u/Code_Tushar/) | **Global #1,278,209** | **141 Solved** <br/> 🟢 91 Easy &bull; 🟡 49 Med &bull; 🔴 1 Hard | [Visit Profile ↗](https://leetcode.com/u/Code_Tushar/) |
 | <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="18" height="18" alt="Codeforces" /> **Codeforces** | [`@Code_Tushar`](https://codeforces.com/profile/Code_Tushar) | **1121** (Max 1205) <br/> `NEWBIE` | **135 Problems** (Distinct Solved) | [Visit Profile ↗](https://codeforces.com/profile/Code_Tushar) |
-| <img src="https://cdn.simpleicons.org/codechef/5B4638" width="18" height="18" alt="CodeChef" /> **CodeChef** | [`@code_tushr`](https://www.codechef.com/users/code_tushr) | **1412** (2★) <br/> `Div 2` &bull; #40,998 Global | **45+ Problems** (Contest Contender) | [Visit Profile ↗](https://www.codechef.com/users/code_tushr) |
+| <img src="https://cdn.simpleicons.org/codechef/5B4638" width="18" height="18" alt="CodeChef" /> **CodeChef** | [`@code_tushr`](https://www.codechef.com/users/code_tushr) | **240** (1★) <br/> `Div 4` &bull; #156,035 Global | **45+ Problems** (Contest Contender) | [Visit Profile ↗](https://www.codechef.com/users/code_tushr) |
 
 ### 📈 Aggregate Problem Solving Progress: **321+ Problems**
 ```text
 LeetCode Solved   : [████████████████████░░░░░░░░░░░░░░░] 141 Solved (91 Easy / 49 Med / 1 Hard)
 Codeforces Solved : [███████████████████░░░░░░░░░░░░░░░░] 135 Solved (Rating: 1121 / Max: 1205)
-CodeChef Progress : [█████████████████████████░░░░░░░░░░] 1412 Rating (2★ • Div 2)
+CodeChef Progress : [████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 240 Rating (1★ • Div 4)
 ```
 
 <p align="center">
   <img src="https://img.shields.io/badge/Total%20DSA%20Solved-321%2B-22c55e?style=for-the-badge&logo=codeforces&logoColor=white" alt="Total Solved" />
   <img src="https://img.shields.io/badge/LeetCode-141%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Badge" />
   <img src="https://img.shields.io/badge/Codeforces-1121%20(newbie)-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Badge" />
-  <img src="https://img.shields.io/badge/CodeChef-1412%20(2%E2%98%85)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Badge" />
+  <img src="https://img.shields.io/badge/CodeChef-240%20(1%E2%98%85)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Badge" />
 </p>
 
-<sub>🔄 <i>Auto-synchronized by GitHub Actions &bull; Last updated: Mon, 30 Nov 2026 05:53:52 GMT</i></sub>
+<sub>🔄 <i>Auto-synchronized by GitHub Actions &bull; Last updated: Tue, 01 Dec 2026 00:54:25 GMT</i></sub>
 </div>
 <!-- CP_STATS_END -->
 
